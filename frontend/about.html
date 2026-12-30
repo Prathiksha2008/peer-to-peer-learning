@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>About - P2P Learning Platform</title>
+    <style>
+    :root{--bg:#071227;--card:#0b1220;--accent:#ff6b6b;--accent2:#ffd36b;--text:#eaf0ff;--muted:#98a0b3;--line:rgba(255,255,255,.08);--radius:12px;--shadow:0 6px 18px rgba(2,6,23,.6)}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;padding:32px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:linear-gradient(180deg,#071227,#031026) fixed;color:var(--text);line-height:1.45;-webkit-font-smoothing:antialiased;color-scheme:dark}
+    .wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+    .top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px;font-weight:700}
+    .brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+    .logo{width:48px;height:48px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#071227;box-shadow:var(--shadow)}
+    nav{display:flex;flex-wrap:wrap;gap:18px}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;transition:color .18s}
+    nav a:hover,nav a[aria-current]{color:#fff}
+    nav a[aria-current]{border-bottom:2px solid var(--accent)}
+    .hero{padding:36px;border-radius:var(--radius);box-shadow:var(--shadow);background:radial-gradient(circle at 90% 0,rgba(255,107,107,.28),transparent 55%),radial-gradient(circle at 70% 120%,rgba(255,211,107,.16),transparent 50%),var(--card)}
+    h1{margin:0 0 8px;font-size:clamp(24px,4vw,36px);letter-spacing:-.02em}
+    h2{margin:0 0 12px}
+    h3{margin:0 0 6px;font-size:18px}
+    p{margin:0 0 12px;color:var(--muted)}
+    .hero p{margin:0;max-width:55ch}
+    .panel,.course,.mentor,.card,.bmi-container,.signin-container,form{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.015)),var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+    .panel form,.signin-container form{background:none;border:0;box-shadow:none;padding:0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .grid h2,.grid .full{grid-column:1/-1;margin:0}
+    .course,.mentor{display:flex;flex-direction:column;align-items:flex-start;transition:transform .18s,box-shadow .18s}
+    .course p{flex:1}
+    .course:hover,.mentor:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(2,6,23,.75)}
+    .narrow{width:100%;max-width:500px;margin:0 auto}
+    .center{text-align:center;color:var(--muted)}.center h2{color:var(--text)}
+    label{display:block;margin:12px 0 6px;font-weight:600;font-size:14px}
+    input,select,textarea{display:block;width:100%;margin:0 0 12px;padding:11px 12px;font:inherit;color:var(--text);background:#111a2c;border:1px solid var(--line);border-radius:8px}
+    textarea{resize:vertical;min-height:110px}
+    .btn,button{display:inline-block;margin-top:8px;padding:11px 18px;font:inherit;font-weight:700;text-decoration:none;color:#081226;background:linear-gradient(90deg,var(--accent),#ff9a6b);border:0;border-radius:10px;cursor:pointer;box-shadow:0 6px 20px rgba(255,107,107,.18);transition:transform .18s,filter .18s}
+    .btn:hover,button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    form button{width:100%}
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+    .links a{color:var(--accent);font-weight:700;text-decoration:none}
+    .links p{margin:16px 0 0}
+    .signin-container,.bmi-container,.card{width:100%;max-width:420px;margin:0 auto;text-align:center}
+    .result{margin-top:16px;font-size:20px;font-weight:700;color:var(--accent2)}
+    canvas,#qrcode canvas{max-width:100%;border-radius:8px;margin:12px auto 0;display:block}
+    #reader{max-width:100%;margin:0 auto}
+    footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 0}
+    @media (max-width:620px){body{padding:16px}.hero{padding:24px}}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<div class="brand"><div class="logo">P2P</div><div>P2P Learning<small>Learn and teach together</small></div></div>
+<nav aria-label="Main navigation">
+    <a href="home.html">Home</a>
+    <a href="web17.html">Courses</a>
+    <a href="mentors.html">Mentors</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+    <h1>About Us</h1>
+    <p>Our mission is to create a collaborative learning environment</p>
+</section>
+
+
+<div class="panel center">
+    <h2>About Us</h2>
+    <p>The P2P Learning Platform connects learners with peers and mentors worldwide.</p>
+    <p>We encourage collaborative projects, knowledge sharing, and skill development.</p>
+</div>
+
+<footer>
+    &copy; 2025 P2P Learning Platform. All rights reserved.
+</footer>
+</div>
+
+
+</body>
+</html>

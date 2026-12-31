@@ -1,4 +1,5 @@
 CREATE DATABASE IF NOT EXISTS p2p_learning CHARACTER SET utf8mb4;
+
 USE p2p_learning;
 
 CREATE TABLE IF NOT EXISTS users (
@@ -34,3 +35,4 @@ CREATE TABLE IF NOT EXISTS messages (
     message TEXT,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
